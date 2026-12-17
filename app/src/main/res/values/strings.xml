@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Relic Sprint</string>
+    <string name="game_subtitle">Lost Kingdom</string>
+    <string name="play_now">RUN NOW</string>
+    <string name="characters">EXPLORERS</string>
+    <string name="settings">SETTINGS</string>
+    <string name="achievements">RELICS &amp; FEATS</string>
+    <string name="pause">Pause</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">RUN AGAIN</string>
+    <string name="main_menu">MAIN MENU</string>
+    <string name="game_over">CAUGHT BY THE GUARDIAN</string>
+    <string name="best_score">BEST</string>
+    <string name="score_label">SCORE</string>
+    <string name="distance_label">DISTANCE</string>
+    <string name="coins_label">COINS</string>
+</resources>

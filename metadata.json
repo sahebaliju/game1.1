@@ -1,0 +1,6 @@
+{
+  "name": "Relic Sprint",
+  "description": "3D endless adventure runner through ancient temple ruins and jungle canopies while escaping a mystical stone guardian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
